@@ -1,0 +1,59 @@
+date,service,type_demande,statut,duree_traitement,priorite
+2025-01-01,Strategy,Analyse,Traité,4,Haute
+2025-01-02,Data,Reporting,Traité,3,Moyenne
+2025-01-02,Operations,Benchmark,En cours,6,Haute
+2025-01-03,Marketing,IA,Ouvert,0,Haute
+2025-01-03,Strategy,Analyse,Traité,5,Moyenne
+2025-01-04,Data,Reporting,Traité,2,Basse
+2025-01-04,Operations,Analyse,En cours,7,Haute
+2025-01-05,Data,IA,Traité,4,Haute
+2025-01-05,Marketing,Benchmark,Traité,3,Moyenne
+2025-01-06,Strategy,Reporting,Ouvert,0,Basse
+2025-01-06,Data,Analyse,Traité,6,Haute
+2025-01-07,Operations,Benchmark,Traité,5,Moyenne
+2025-01-07,Marketing,IA,En cours,8,Haute
+2025-01-08,Strategy,Analyse,Traité,4,Moyenne
+2025-01-08,Data,Reporting,Traité,3,Basse
+2025-01-09,Operations,Analyse,Ouvert,0,Haute
+2025-01-09,Data,IA,Traité,5,Haute
+2025-01-10,Marketing,Benchmark,Traité,4,Moyenne
+2025-01-10,Strategy,Reporting,En cours,6,Moyenne
+2025-01-11,Operations,Analyse,Traité,7,Haute
+2025-01-11,Data,Reporting,Traité,2,Basse
+2025-01-12,Marketing,IA,Ouvert,0,Haute
+2025-01-12,Strategy,Benchmark,Traité,5,Moyenne
+2025-01-13,Data,Analyse,Traité,4,Haute
+2025-01-13,Operations,Reporting,En cours,6,Moyenne
+2025-01-14,Marketing,Analyse,Traité,3,Basse
+2025-01-15,Strategy,Analyse,Traité,5,Haute
+2025-01-15,Data,IA,En cours,6,Haute
+2025-01-16,Operations,Benchmark,Traité,4,Moyenne
+2025-01-16,Marketing,Reporting,Traité,3,Basse
+2025-01-17,Strategy,IA,Ouvert,0,Haute
+2025-01-17,Data,Analyse,Traité,6,Haute
+2025-01-18,Operations,Analyse,En cours,7,Haute
+2025-01-18,Marketing,Benchmark,Traité,4,Moyenne
+2025-01-19,Strategy,Reporting,Traité,5,Moyenne
+2025-01-19,Data,Reporting,Traité,3,Basse
+2025-01-20,Operations,IA,Ouvert,0,Haute
+2025-01-20,Marketing,Analyse,Traité,4,Moyenne
+2025-01-21,Strategy,Benchmark,Traité,6,Haute
+2025-01-21,Data,IA,Traité,5,Haute
+2025-01-22,Operations,Reporting,En cours,6,Moyenne
+2025-01-22,Marketing,IA,Traité,4,Moyenne
+2025-01-23,Strategy,Analyse,Traité,5,Moyenne
+2025-01-23,Data,Reporting,Traité,3,Basse
+2025-01-24,Operations,Benchmark,Traité,4,Moyenne
+2025-01-24,Marketing,Analyse,Ouvert,0,Haute
+2025-01-25,Strategy,IA,Traité,6,Haute
+2025-01-25,Data,Analyse,Traité,4,Haute
+2025-01-26,Operations,Analyse,En cours,7,Haute
+2025-01-26,Marketing,Benchmark,Traité,5,Moyenne
+2025-01-27,Strategy,Reporting,Traité,4,Basse
+2025-01-27,Data,IA,En cours,6,Haute
+2025-01-28,Operations,Reporting,Traité,5,Moyenne
+2025-01-28,Marketing,IA,Traité,4,Haute
+2025-01-29,Strategy,Benchmark,Traité,6,Moyenne
+2025-01-29,Data,Reporting,Traité,3,Basse
+2025-01-30,Operations,Analyse,Ouvert,0,Haute
+2025-01-30,Marketing,Analyse,Traité,4,Moyenne
